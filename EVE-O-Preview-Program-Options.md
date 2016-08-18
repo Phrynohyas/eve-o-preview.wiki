@@ -17,3 +17,7 @@
 | Highlight active client | Determines whether the thumbnail of the active EVE client should be highlighted with a bright border |
 | Color | Color used to highlight the active client's thumbnail in case the corresponding option is set |
 | Thumbnails list | List of currently active EVE client thumbnails. Checking an element in this list will hide the corresponding thumbnail. However these checks are not persisted and on the next EVE client or EVE-O Preview run the thumbnail will be visible again |
+
+Thumbnail windows can be dragged to a new position using the right mouse button.
+
+Thumbnail windows can be resized using mouse when both left and right mouse buttons are pressed.
